@@ -67,7 +67,7 @@ fun ImportCertScreen(isReimport: Boolean = false, onImported: () -> Unit) {
             )
             Spacer(Modifier.height(12.dp))
             Text(
-                "Fetch the current inkay-admin.p12 from the dashboard (Admin → " +
+                "Fetch the current rvt-admin.p12 from the dashboard (Admin → " +
                     "Download client cert) on a device that already has a valid cert, " +
                     "transfer it to this phone, then import it below. The app renews " +
                     "it automatically on its own from then on.",

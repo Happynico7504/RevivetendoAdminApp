@@ -25,11 +25,11 @@ class ApiException(message: String, val httpCode: Int? = null) : Exception(messa
 object ApiClient {
     const val BASE_HOST = "https://revivetendo-dashboard.nicochristmann.net"
 
-    // The Apache2 box (BASE_HOST) forwards everything under /inkay/ to nginx,
+    // The Apache2 box (BASE_HOST) forwards everything under /rvt/ to nginx,
     // which strips that prefix before proxying to relay-admin - so relay-admin's
-    // own /admin/... routes are reached externally as /inkay/admin/...
+    // own /admin/... routes are reached externally as /rvt/admin/...
     // (see /etc/nginx/sites-available/revivetendo-dashboard.nicochristmann.net).
-    const val ADMIN_BASE = "$BASE_HOST/inkay/admin"
+    const val ADMIN_BASE = "$BASE_HOST/rvt/admin"
     private const val API_BASE = "$ADMIN_BASE/api/v1"
 
     private val json = Json { ignoreUnknownKeys = true }
